@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My APP</string>
+    <string name="Android">Example of Funcionality</string>
+    <string name="titulo">Example of Funcionality</string>
+    <string name="android">Hello, Android\n</string>
+    <string name="Contador">Count</string>
+    <string name="btAndroid">Hi, Android</string>
+    <string name="Ciclo">Screen of Cicle</string>
+</resources>

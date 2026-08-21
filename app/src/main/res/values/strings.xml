@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Meu App</string>
+    <string name="Android">Exemplo de Funcionalidade</string>
+    <string name="titulo">Exemplos de Funcionalidade</string>
+    <string name="android">Olá Android\n</string>
+    <string name="Contador">Contador</string>
+    <string name="btAndroid">Olá, Android</string>
+    <string name="Ciclo">Tela de Ciclo</string>
+</resources>
