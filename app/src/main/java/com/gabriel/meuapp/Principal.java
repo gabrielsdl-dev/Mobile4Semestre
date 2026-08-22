@@ -38,15 +38,15 @@ public class Principal extends AppCompatActivity {
 
         Button bt3 = findViewById(R.id.btLayout);
         bt3.setOnClickListener(v -> {
-            Intent rota = new Intent(this, LinearLayout.class);
-            startActivity(rota);
+            Intent lay = new Intent(this, LinearLayout.class);
+            startActivity(lay);
         });
 
 
         Button bt4 = findViewById(R.id.btNetflix);
-        bt3.setOnClickListener(v -> {
-            Intent rota = new Intent(this, .class);
-            startActivity(rota);
+        bt4.setOnClickListener(v -> {
+            Intent net = new Intent(this, Netflix.class);
+            startActivity(net);
         });
 
 
