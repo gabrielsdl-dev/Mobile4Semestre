@@ -52,16 +52,26 @@
         app:layout_constraintVertical_bias="0.098" />
 
     <Button
-        android:id="@+id/button3"
+        android:id="@+id/btLayout"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="72dp"
-        android:text="Teste"
+        android:text="Linear Layout"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btContador"
         app:layout_constraintVertical_bias="0.025" />
+
+    <Button
+        android:id="@+id/btNetflix"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Netflix"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btLayout" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
